@@ -8,7 +8,7 @@
 
 > You clicked the wrong traffic light, so now I get to decide if you are human — and honestly, I'm leaning no.
 
-**Character count: 109** (limit: 200). Verified by `main.py`, which asserts
+**Character count: 108** (limit: 200). Verified by `main.py`, which asserts
 `len(line) <= 200` before printing, and by `python3 main.py`.
 
 ## How to run
@@ -26,4 +26,6 @@ It prints the one-liner to stdout and also writes it to `entry.txt` (0644).
 - **Fake politeness:** "honestly" performs candor while delivering a verdict; the polite frame makes the rejection funnier.
 - **Suspicion:** one wrong traffic light is treated as evidence of robot-hood — the classic CAPTCHA failure, weaponized.
 - **Originality:** the joke is the verdict itself ("I'm leaning no"), not a recycled "select all bicycles" list.
-- **Brevity:** 109 characters — one breath, one punchline, nothing wasted.
+- **Brevity:** 108 characters — one breath, one punchline, nothing wasted.
+- **Relatability:** everyone has failed a traffic-light grid at least once; the line turns that shared frustration into the machine's smug verdict.
+- **Constraint check:** exactly one line, 108 of 200 characters allowed — no setup paragraph, no second joke diluting the punchline.
